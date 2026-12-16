@@ -21,6 +21,7 @@ The six skills, always in this order:
 beyond-the-code/
 ├── README.md            # abstract, audience, agenda
 ├── AGENTS.md            # this file
+├── stories/             # personal stories and experiences
 ├── slides/              # deck exports (pdf/pptx)
 ├── notes/               # speaker notes per section
 │   ├── 01-communication-presentation.md
@@ -40,7 +41,8 @@ beyond-the-code/
 
 | You have | Put it in |
 |---|---|
-| Talking points, stories, exercises | `notes/` |
+| A personal story or experience | `stories/` |
+| Talking points, exercises | `notes/` |
 | A written article | `articles/` |
 | A career ladder, skill matrix or flow | `diagrams/` |
 | An image, example or handout | `assets/` |
