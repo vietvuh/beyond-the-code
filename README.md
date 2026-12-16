@@ -63,6 +63,7 @@ This is a simplified map. Titles differ between companies, people move between t
 
 | Folder | Content |
 |---|---|
+| [stories/](stories/) | Personal stories and experiences, collected over time |
 | [slides/](slides/) | Deck exports (PDF, PPTX) |
 | [notes/](notes/) | Speaker notes, one file per skill |
 | [articles/](articles/) | The talk as a written article series |
